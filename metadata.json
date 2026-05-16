@@ -1,0 +1,8 @@
+{
+  "name": "Image Gen UI (Luchi Clone)",
+  "description": "A frontend UI clone of luchi image generation chat, ready for New API backend integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
